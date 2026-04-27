@@ -1,0 +1,124 @@
+1. Create VM on Azure portal
+  Enable SSH, HTTP & HTTPS ports
+
+2. Connect to VM using SSH
+
+  ssh -i insurance-ai-foundry.pem azureuser@insurance-ai-foundry.eastus2.cloudapp.azure.com 
+
+  Note: If it gives unprotected PEM file error, move the file to Desktop and run the command
+
+3. Setup the VM
+
+  Upgrade
+  -------
+
+  sudo apt update
+  sudo apt upgrade
+
+  Install Nginx
+  --------------
+
+  sudo apt install nginx
+
+  Install NodeJS
+  -----------------
+
+  cd ~
+  curl -sL https://deb.nodesource.com/setup_14.x -o nodesource_setup.sh
+  sudo bash nodesource_setup.sh
+  sudo apt install nodejs
+  node -v
+
+  Install required packages
+  ---------------------
+  sudo apt install python3-pip
+  sudo apt-get install -y python3-httptools
+  sudo apt-get install -y python3-uvloop
+  sudo apt-get install -y python3-uvicorn
+
+4. Clone the repo
+  git clone https://polarsled@dev.azure.com/polarsled/MLOPS/_git/ms-ai-foundry
+
+5. Setup backend service
+  cd ms-ai-foundry/car-insurance
+  git checkout prod
+  pip install -r requirements.txt
+
+  which uvicorn
+  /usr/bin/uvicorn
+
+  sudo vi /etc/systemd/system/ms-ai-foundry-backend.service
+  ```
+    [Unit]
+    Description=Backend server for MS Foundry Insurance Application
+    After=network.target
+
+    [Service]
+    User=azureuser
+    WorkingDirectory=/home/azureuser/ms-ai-foundry/car-insurance
+    ExecStart=/usr/bin/uvicorn --host 0.0.0.0 --port 8000 app:app
+    Restart=always
+
+    [Install]
+    WantedBy=multi-user.target
+  ```
+
+  sudo cat /etc/systemd/system/ms-ai-foundry-backend.service
+
+  sudo systemctl daemon-reload
+  sudo systemctl start ms-ai-foundry-backend
+  
+  sudo systemctl enable ms-ai-foundry-backend
+  sudo systemctl status ms-ai-foundry-backend
+
+6. Setup Frontend service
+  cd ~/ms-ai-foundry/car-insurance-frontend/
+  npm install
+  npm run build
+  sudo rm /etc/nginx/sites-enabled/default
+
+  Make folder for the build
+  ------------------------------
+  cd /var/www/
+  sudo mkdir ms-ai-foundry.com
+  cd ms-ai-foundry.com/
+  sudo mkdir html
+
+  Copy the build to the folder
+  ----------------------------------
+  cd ~/ms-ai-foundry/car-insurance-frontend/
+  sudo rm -rf /var/www/ms-ai-foundry.com/html/* 
+  sudo cp -r build/* /var/www/ms-ai-foundry.com/html/  
+
+
+
+
+  sudo vi /etc/nginx/sites-available/ms-ai-foundry.com
+  ```
+  server {
+    listen 80;
+    listen [::]:80;
+
+
+    root /var/www/ms-ai-foundry.com/html;
+
+    index index.html index.htm index.nginx-debian.html;
+
+    server_name ms-ai-foundry.com www.ms-ai-foundry.com;
+
+    location / {
+            root /var/www/ms-ai-foundry.com/html;
+            index index.html index.htm index.nginx-debian.html;
+            try_files $uri $uri/ /index.html =404;
+    }
+  }
+  ```
+
+  sudo ln -s /etc/nginx/sites-available/ms-ai-foundry.com /etc/nginx/sites-enabled/ms-ai-foundry.com
+
+  sudo systemctl reload nginx
+
+  systemctl status nginx.service
+
+
+

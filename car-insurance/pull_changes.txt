@@ -1,0 +1,24 @@
+echo "------------- Fetching the backend & backend changes -------------"
+cd ~/ms-ai-foundry/car-insurance
+git fetch && git pull 
+
+echo "------------- Fetching the frontend changes -------------"
+cd ~/ms-ai-foundry/car-insurance-frontend/
+npm install
+
+echo "------------- Creating Production Build -------------"
+npm run build
+
+echo "------------- Removing old frontend build -------------"
+sudo rm -rf /var/www/ms-ai-foundry.com/html/*
+
+echo "------------- Copying new frontend build -------------"
+sudo cp -r build/* /var/www/ms-ai-foundry.com/html/
+
+echo "------------- Restarting backend service -------------"
+sudo systemctl restart ms-ai-foundry-backend.service
+
+echo "------------- Restarting frontend service -------------"
+sudo systemctl reload nginx       
+
+echo "------------- Refresh successful -------------"

@@ -1,0 +1,16 @@
+.venv
+.vscode
+
+*/__pycache__/*
+*/images/*
+*/results/*
+*.jpg
+*.jpeg
+*.jfif
+*.webp
+*.pyc
+*cpython*
+
+car-insurance/ms-ai-foundry-env
+
+logs.txt

@@ -1,0 +1,74 @@
+{
+	"data": [
+		{
+			"claim_id": "123ADX789",
+			"make": "tata",
+			"model": "nexon",
+			"date": "May 18, 2018",
+			"location": "Noida Sector 12, Delhi",
+			"starting_price": "7.79 Lakh",
+			"engine": "1497CC",
+			"mileage": "24.1KM/L",
+			"fuel_type": "Petrol",
+			"transmission": "Manual",
+			"path": "Inference/inputs/images/tata-nexon-accident-front-view-1c6d.jpg",
+			"accident_description": "Frontal collision of the car with the back of the truck on the highway due to unwanted breaking of truck"
+		},
+		{
+			"claim_id": "346IOY987",
+			"make": "tata",
+			"model": "nano",
+			"date": "Jun 20, 2020",
+			"location": "Ghatkopar West, Mumbai",
+			"starting_price": "2.05 Lakh",
+			"engine": "624cc",
+			"mileage": "25.39 to 36 km/kg",
+			"fuel_type": "Petrol",
+			"transmission": "Manual",
+			"path": "Inference/inputs/images/Tata_Nano.jpg",
+			"accident_description": "The car was hit by a speeding auto-rickshaw resulting in frontal damage to the car"
+		},
+		{
+			"claim_id": "456ORT089",
+			"make": "tata",
+			"model": "tiago",
+			"date": "Aug 28, 2020",
+			"location": "Bommanahalli, Bengaluru",
+			"starting_price": "5.54 Lakh",
+			"engine": "1199 cc",
+			"mileage": "19.0 - 19.01 kmpl",
+			"fuel_type": "Petrol",
+			"transmission": "Manual",
+			"path": "Inference/inputs/images/Tata-Tiago-accident-driver-safe-img2.jpg",
+			"accident_description": "Due to low visibility lighting conditions the co-driver side of the car was hit by a speeding vehicle"
+		},
+		{
+			"claim_id": "567RTY098",
+			"make": "tata",
+			"model": "harrier",
+			"date": "Jan 14, 2021",
+			"location": "Madhapur, Hyderabad",
+			"starting_price": "15 Lakh",
+			"engine": "1956 cc",
+			"mileage": "14.6 - 16.35 kmpl",
+			"fuel_type": "Diesel",
+			"transmission": "Manual",
+			"path": "Inference/inputs/images/tata_harrier_1.jpg",
+			"accident_description": "A wild animal hit the car while crossing the road resulting in damage to driver side of the vehicle"
+		},
+		{
+			"claim_id": "212EHJ989",
+			"make": "mahendra",
+			"model": "thar",
+			"date": "Dec 26, 2022",
+			"location": "Guindy Industrial Estate, Chennai",
+			"starting_price": "12.73 lakh",
+			"engine": "1497 cc",
+			"mileage": "15.2 KM/L",
+			"fuel_type": "Diesel",
+			"transmission": "Manual",
+			"path": "Inference/inputs/images/thar.jpg",
+			"accident_description": "Co-driver side damage to the vehicle due to the limited road on a hill-way slope"
+		}
+	]
+}

@@ -1,0 +1,196 @@
+{
+    "tata": {
+        "nexon": {
+            "high": {
+                "door": 12500,
+                "front_bumper": 8000,
+                "rear_bumper": 6000,
+                "hood": 15000,
+                "headlamp": 5000
+            },
+            "med": {
+                "door": 6000,
+                "front_bumper": 4000,
+                "rear_bumper": 3000,
+                "hood": 8000,
+                "headlamp": 5000
+            },
+            "low": {
+                "door": 3000,
+                "front_bumper": 2500,
+                "rear_bumper": 2500,
+                "hood": 4000,
+                "headlamp": 1000
+            }
+        },
+        "nano": {
+            "high": {
+                "door": 8000,
+                "front_bumper": 6000,
+                "rear_bumper": 6000,
+                "hood": 10000,
+                "headlamp": 3500
+            },
+            "med": {
+                "door": 4000,
+                "front_bumper": 3000,
+                "rear_bumper": 3000,
+                "hood": 6000,
+                "headlamp": 3500
+            },
+            "low": {
+                "door": 2500,
+                "front_bumper": 2000,
+                "rear_bumper": 2000,
+                "hood": 4000,
+                "headlamp": 1000
+            }
+        },
+        "tiago": {
+            "high": {
+                "door": 10000,
+                "front_bumper": 6000,
+                "rear_bumper": 5000,
+                "hood": 12500,
+                "headlamp": 4000
+            },
+            "med": {
+                "door": 6000,
+                "front_bumper": 4000,
+                "rear_bumper": 4000,
+                "hood": 8000,
+                "headlamp": 4000
+            },
+            "low": {
+                "door": 3500,
+                "front_bumper": 2500,
+                "rear_bumper": 2500,
+                "hood": 5000,
+                "headlamp": 1000
+            }
+        },
+        "harrier": {
+            "high": {
+                "door": 12500,
+                "front_bumper": 8000,
+                "rear_bumper": 7000,
+                "hood": 15000,
+                "headlamp": 6000
+            },
+            "med": {
+                "door": 7500,
+                "front_bumper": 5000,
+                "rear_bumper": 4000,
+                "hood": 9000,
+                "headlamp": 4000
+            },
+            "low": {
+                "door": 4000,
+                "front_bumper": 2500,
+                "rear_bumper": 2500,
+                "hood": 6000,
+                "headlamp": 1000
+            }
+        }
+    },
+    "mahendra": {
+        "thar": {
+            "high": {
+                "door": 10000,
+                "front_bumper": 6000,
+                "rear_bumper": 5000,
+                "hood": 12500,
+                "headlamp": 4000
+            },
+            "med": {
+                "door": 6000,
+                "front_bumper": 4000,
+                "rear_bumper": 4000,
+                "hood": 8000,
+                "headlamp": 4000
+            },
+            "low": {
+                "door": 3500,
+                "front_bumper": 2500,
+                "rear_bumper": 2500,
+                "hood": 5000,
+                "headlamp": 1000
+            }
+        }
+    },
+    "toyota": {
+        "innova": {
+            "high": {
+                "door": 10000,
+                "front_bumper": 6000,
+                "rear_bumper": 5000,
+                "hood": 12500,
+                "headlamp": 4000
+            },
+            "med": {
+                "door": 6000,
+                "front_bumper": 4000,
+                "rear_bumper": 4000,
+                "hood": 8000,
+                "headlamp": 4000
+            },
+            "low": {
+                "door": 3500,
+                "front_bumper": 2500,
+                "rear_bumper": 2500,
+                "hood": 5000,
+                "headlamp": 1000
+            }
+        }
+    },
+    "mercedes": {
+        "benz_c": {
+            "high": {
+                "door": 10000,
+                "front_bumper": 6000,
+                "rear_bumper": 5000,
+                "hood": 12500,
+                "headlamp": 4000
+            },
+            "med": {
+                "door": 6000,
+                "front_bumper": 4000,
+                "rear_bumper": 4000,
+                "hood": 8000,
+                "headlamp": 4000
+            },
+            "low": {
+                "door": 3500,
+                "front_bumper": 2500,
+                "rear_bumper": 2500,
+                "hood": 5000,
+                "headlamp": 1000
+            }
+        }
+    },
+    "hundai": {
+        "grand_i10": {
+            "high": {
+                "door": 10000,
+                "front_bumper": 6000,
+                "rear_bumper": 5000,
+                "hood": 12500,
+                "headlamp": 4000
+            },
+            "med": {
+                "door": 6000,
+                "front_bumper": 4000,
+                "rear_bumper": 4000,
+                "hood": 8000,
+                "headlamp": 4000
+            },
+            "low": {
+                "door": 3500,
+                "front_bumper": 2500,
+                "rear_bumper": 2500,
+                "hood": 5000,
+                "headlamp": 1000
+            }
+        }
+    }
+}
